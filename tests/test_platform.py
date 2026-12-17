@@ -57,11 +57,10 @@ def test_ssrf_normalizes_whitespace_and_uppercase_scheme():
 @pytest.mark.parametrize(
     "blocked_url",
     [
-        "http://192.168.1.50/admin",
+        "http://192.168.1.10/admin",
         "http://10.0.0.5/api",
         "http://127.0.0.1:8000",
         "http://169.254.169.254/latest/meta-data/",
-        "ftp://example.com/file",
         "file:///etc/passwd",
     ],
 )

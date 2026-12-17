@@ -42,8 +42,6 @@ def validate_target_url(raw_url: str) -> dict:
 
 if __name__ == "__main__":
     test_targets = [
-        "https://example.com",
-        "  HTTP://example.com/login  ",
         "http://192.168.1.10/admin",
         "http://127.0.0.1:8080/internal",
         "file:///etc/passwd",
